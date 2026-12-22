@@ -1,0 +1,46 @@
+newmtl leaf_dark
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.05 0.05 0.05
+map_Kd leaf_dark.jpg
+
+newmtl leaf_light
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.05 0.05 0.05
+map_Kd leaf_light.jpg
+
+newmtl grapes
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.05 0.05 0.05
+map_Kd grapes.jpg
+
+newmtl shoots
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.05 0.05 0.05
+map_Kd shoots.jpg
+
+newmtl posts
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.05 0.05 0.05
+map_Kd posts.jpg
+
+newmtl post_mid
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.05 0.05 0.05
+map_Kd post_mid.jpg
+
+newmtl trunks
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.05 0.05 0.05
+map_Kd trunks.jpg
+
+newmtl wire
+Ka 0.35 0.35 0.36
+Kd 0.35 0.35 0.36
+Ks 0.3 0.3 0.3

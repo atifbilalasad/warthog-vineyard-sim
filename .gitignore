@@ -1,0 +1,23 @@
+# colcon workspace output
+build/
+install/
+log/
+
+# Python / editors
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+*.swp
+*.blend1
+
+# Original vine mesh: 1.4 GB, above GitHub's file limit. Published as a release
+# download instead (see README). The collision mesh is not used.
+/clearpath_gz/worlds/3d_vineyard.dae
+/clearpath_gz/worlds/3d_vineyard.dae.xz
+/clearpath_gz/worlds/3d_vineyard_collision.stl
+
+# First version of the world, replaced by the generated vineyard.sdf
+/clearpath_gz/worlds/vineyard_original.sdf
+/clearpath_gz/worlds/ground_3d.dae
+/clearpath_gz/worlds/GroundForest003_COL_VAR1_3K.jpg.001.jpg
